@@ -24,7 +24,7 @@ bank-note-authentication/
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/0Xuser100/BankNotePredictorUsingFastApi-Predict-real-vs.-fake-banknotes-using-ML.git
+   git clone https://github.com/mahmoud-abdelhamid-ai/BankNotePredictorUsingFastApi-Predict-real-vs.-fake-banknotes-using-ML.git
    cd BankNotePredictorUsingFastApi-Predict-real-vs.-fake-banknotes-using-ML
    ```
 
